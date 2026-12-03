@@ -1,18 +1,19 @@
-BPDC ESCAPE — UPDATED SOURCE
+# BPDC Escape
+A Java-based escape room game developed using
+Object-Oriented Programming principles.
 
-Contents
-- src/*.java: Java Swing game source
-- src/campus-entrance.jpg: supplied BITS Pilani Dubai Campus title-page photograph
-- src/bits-crest.png: campus crest asset
+## Features
+- Multiple playable levels
+- Interactive game objects
+- Clue collection and journal
+- Puzzle and keypad validation
+- Hint system
+- Timer-based gameplay
+- Level progression
 
-Run from this folder:
-  javac -d out src/*.java
-  cp src/campus-entrance.jpg out/
-  cp src/bits-crest.png out/
-  java -cp out Main
+## Technologies Used
+- Java
+- Java Swing
+- Object-Oriented Programming
 
-GAME ORDER
-  Level 1: Auditorium / Hall — code 374
-  Level 2: Recreation Room — code 863
-  Level 3: Main Lobby / Final Exit — code 625
 
